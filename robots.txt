@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yunhaer.github.io/qr-studio/sitemap.xml
