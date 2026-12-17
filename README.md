@@ -5,9 +5,9 @@
 
 **리다이렉트 단축 주소를 쓰지 않고 내용을 QR 안에 직접 담기 때문에 유효기간이 없습니다.** 회원가입·로그인·워터마크·추적 링크가 없고, QR 생성과 합성 전부가 브라우저 안에서 실행됩니다. 수익화 웹도구 7호입니다.
 
-- 배포 주소: **https://yunhaer.github.io/qr-studio/** (2026-12-17 배포 완료 · 라이브 브라우저 검증 132/132 통과)
-- 개인정보처리방침: https://yunhaer.github.io/qr-studio/privacy.html
-- 이전 도구: [1호 주식 평단가·양도세 계산기](https://yunhaer.github.io/stock-calc/) · [2호 CB·유상증자 희석 시뮬레이터](https://yunhaer.github.io/dilution-sim/) · [3호 이미지 압축·변환](https://yunhaer.github.io/image-tools/) · [4호 AI 화질 업스케일러](https://yunhaer.github.io/ai-upscaler/) · [5호 PDF 도구](https://yunhaer.github.io/pdf-tools/) · [6호 썸네일 제작기](https://yunhaer.github.io/thumb-maker/)
+- 배포 주소: **https://yunhaer.com/qr-studio/** (2026-12-17 배포 완료 · 라이브 브라우저 검증 132/132 통과)
+- 개인정보처리방침: https://yunhaer.com/qr-studio/privacy.html
+- 이전 도구: [1호 주식 평단가·양도세 계산기](https://yunhaer.com/stock-calc/) · [2호 CB·유상증자 희석 시뮬레이터](https://yunhaer.com/dilution-sim/) · [3호 이미지 압축·변환](https://yunhaer.com/image-tools/) · [4호 AI 화질 업스케일러](https://yunhaer.com/ai-upscaler/) · [5호 PDF 도구](https://yunhaer.com/pdf-tools/) · [6호 썸네일 제작기](https://yunhaer.com/thumb-maker/)
 
 ## 파일
 
@@ -131,7 +131,7 @@ python3 web-tools/qr-studio-tests/run_browser_test.py  # 실제 Chromium: 5종 �
 ## 배포
 
 2026-12-17 배포 완료. GitHub Pages 저장소 `yunhaer/qr-studio`(Public)의 `main` 브랜치 루트에 이 폴더의 파일 6개가 올라가 있고, `Settings → Pages`는 `Deploy from a branch` · `main` · `/(root)` · Enforce HTTPS로 설정되어 있습니다.
-`canonical`, `og:url`, `og:image`, `sitemap.xml`, `robots.txt` 모두 `https://yunhaer.github.io/qr-studio/` 기준으로 맞춰져 있습니다.
+`canonical`, `og:url`, `og:image`, `sitemap.xml`, `robots.txt` 모두 `https://yunhaer.com/qr-studio/` 기준으로 맞춰져 있습니다.
 파일을 고칠 때는 이 폴더의 파일을 원격 `main`에 반영하면 1~2분 안에 라이브에 반영됩니다.
 
 ## 주의
